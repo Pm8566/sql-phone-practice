@@ -21,3 +21,4 @@
 - 2026-11-29 20:12 | Q3 | CORRECT | 1872 min | `SELECT asset_type FROM assets;`
 - 2026-11-30 21:19 | Q5 | CORRECT | 499 min | `SELECT * FROM assets WHERE brand IN ('Dell');`
 - 2026-12-01 19:31 | Q9 | WRONG | 391 min | `SELECT * FROM assets  WHERE received_date IN ('2026-09-%')`
+- 2026-12-01 19:32 | Q9 | WRONG | 392 min | `SELECT * FROM assets WHERE received_date LIKE ('2026-09-%')`
