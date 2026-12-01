@@ -20,3 +20,4 @@
 - 2026-11-28 03:58 | Q8 | CORRECT | 2338 min | `SELECT serial, value_gbp FROM assets WHERE asset_type IN ('Laptop');`
 - 2026-11-29 20:12 | Q3 | CORRECT | 1872 min | `SELECT asset_type FROM assets;`
 - 2026-11-30 21:19 | Q5 | CORRECT | 499 min | `SELECT * FROM assets WHERE brand IN ('Dell');`
+- 2026-12-01 19:31 | Q9 | WRONG | 391 min | `SELECT * FROM assets  WHERE received_date IN ('2026-09-%')`
