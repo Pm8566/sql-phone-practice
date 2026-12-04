@@ -26,3 +26,4 @@
 - 2026-12-04 19:39 | Q9 | WRONG | 3279 min | `SELECT * FROM assets WHERE received_date = '10/9/2026'`
 - 2026-12-04 19:40 | Q9 | WRONG | 3280 min | `SELECT * FROM assets WHERE received_date = '2026/9/10'`
 - 2026-12-04 19:50 | Q9 | WRONG | 3290 min | `SELECT * FROM assets WHERE received_date = '2026-10-9'`
+- 2026-12-04 19:50 | Q9 | WRONG | 3290 min | `SELECT * FROM assets WHERE received_date = '2026-9-10'`
