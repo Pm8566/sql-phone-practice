@@ -78,5 +78,125 @@
     "hint": "ORDER BY ... DESC sorts highest first.",
     "ordered": true,
     "fingerprint": "b4c0c1593dda957800745e5d7bdf5f87e34bd2c27d478e07624f9627f6fe714c"
+  },
+  {
+    "id": 11,
+    "level": 3,
+    "question": "Show each received_date once, oldest first.",
+    "hint": "DISTINCT plus ORDER BY. Text dates sort correctly because they're written year-month-day.",
+    "ordered": true,
+    "fingerprint": "d8d559d7976ef200765ec1bd04e056cbc191d61a49234dfca0ce799551505118"
+  },
+  {
+    "id": 12,
+    "level": 3,
+    "question": "Show the serial and value_gbp of the 3 most valuable assets.",
+    "hint": "Sort highest first, then LIMIT 3.",
+    "ordered": true,
+    "fingerprint": "84a2299a2ddd61dd986a10bfac6f5e70d7b7d802ad94ffcefc19c08b299013cc"
+  },
+  {
+    "id": 13,
+    "level": 3,
+    "question": "Show the serial and brand of every laptop, sorted by brand A to Z.",
+    "hint": "WHERE first, then ORDER BY. A to Z is the default (ASC).",
+    "ordered": true,
+    "fingerprint": "ae157c2f30232492efd165041fd412748882417f315d253bdc55f8979f5ec77b"
+  },
+  {
+    "id": 14,
+    "level": 4,
+    "question": "How many assets are there in total?",
+    "hint": "COUNT(*) counts rows.",
+    "ordered": false,
+    "fingerprint": "a8f2ecf6c811b67c050190173c8b89ce2c99b7993d29235ff3bf656b6a2c505e"
+  },
+  {
+    "id": 15,
+    "level": 4,
+    "question": "What is the total value_gbp of all assets added together?",
+    "hint": "SUM(column) adds up a column.",
+    "ordered": false,
+    "fingerprint": "ffdfe1a1af40cb05bd304d3b75c8debc7da83a907f8d11b565f8d20a37bca11d"
+  },
+  {
+    "id": 16,
+    "level": 4,
+    "question": "How many assets have the status Erased?",
+    "hint": "COUNT(*) with a WHERE.",
+    "ordered": false,
+    "fingerprint": "06d033ece6645de592db973644cf7357255f24536ff7b03c3b2ace10736f7636"
+  },
+  {
+    "id": 17,
+    "level": 4,
+    "question": "What is the highest value_gbp of any asset?",
+    "hint": "MAX(column).",
+    "ordered": false,
+    "fingerprint": "05669e290f548098adb09959bbe0e1153a7a8793f2696400162cce1c2a7db73d"
+  },
+  {
+    "id": 18,
+    "level": 4,
+    "question": "What is the average value_gbp of the laptops?",
+    "hint": "AVG(column) with a WHERE. Don't round it.",
+    "ordered": false,
+    "fingerprint": "bad26eaf7ec4e47a5c3b0fe94fc5955f9d967c89ae47b593be27534a4d2e20e5"
+  },
+  {
+    "id": 19,
+    "level": 4,
+    "question": "What is the total value_gbp of the assets that are Awaiting erasure?",
+    "hint": "SUM with a WHERE.",
+    "ordered": false,
+    "fingerprint": "31296ff2dc410b4f296b4dab0f5f974e326f67dc475ed5dfa9a8ab4c9a3fc126"
+  },
+  {
+    "id": 20,
+    "level": 5,
+    "question": "Show each asset_type and how many assets there are of that type.",
+    "hint": "GROUP BY asset_type, and COUNT(*) next to it. Put asset_type first.",
+    "ordered": false,
+    "fingerprint": "a9f7ee58c91828ba28d033f438a93ecb2d17772faa464b360a58be4d45867307"
+  },
+  {
+    "id": 21,
+    "level": 5,
+    "question": "Show each brand and the total value_gbp of its assets.",
+    "hint": "GROUP BY brand with SUM(value_gbp). Brand first.",
+    "ordered": false,
+    "fingerprint": "119112a757d17e8e53116094634f336c385b5efdc71e3cd9734c2f99f55a40ad"
+  },
+  {
+    "id": 22,
+    "level": 5,
+    "question": "Show each status and how many assets have it.",
+    "hint": "Same pattern as grouping by type, but on status.",
+    "ordered": false,
+    "fingerprint": "12923f757d16ab4f26c44b74d137f5d82b631a39dba3aee55eb600e842a18f1c"
+  },
+  {
+    "id": 23,
+    "level": 5,
+    "question": "Show each asset_type and its average value_gbp.",
+    "hint": "GROUP BY with AVG. Don't round it.",
+    "ordered": false,
+    "fingerprint": "bfb7075ca9154cb285336ca0aacf1f3bdd1169e5ad0cd1bf219a1d8183adf75a"
+  },
+  {
+    "id": 24,
+    "level": 5,
+    "question": "Show the brands that have more than one asset, with how many each has.",
+    "hint": "WHERE can't filter groups. HAVING COUNT(*) > 1 can.",
+    "ordered": false,
+    "fingerprint": "8d74c4dfe7de6bc6938535d91986944bbe875f9b4e0db2560a2c16af80a47dd2"
+  },
+  {
+    "id": 25,
+    "level": 5,
+    "question": "Show each asset_type whose total value_gbp is over 200, with that total.",
+    "hint": "GROUP BY, SUM, then HAVING on the SUM.",
+    "ordered": false,
+    "fingerprint": "8f2c8299c1a470b1a2dfca00720100819cdaef3e3fb11147ecc0054d56a62796"
   }
 ]
